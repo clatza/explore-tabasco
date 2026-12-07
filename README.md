@@ -1,51 +1,32 @@
 # Explore Tabasco
 
-Explore Tabasco is a tourism-focused website created to showcase the culture, history, nature, gastronomy, and destinations of Tabasco, Mexico.
+**Live site:** https://sites.google.com/view/explore-tabasco-2026/home
 
-This project was originally developed by the team behind the repository:
+Explore Tabasco is a bilingual-ready tourism website that promotes the culture, history, nature and food of Tabasco, Mexico, for international visitors arriving in the region around the **FIFA World Cup 2026**.
 
-https://github.com/iManzs03/tabasco-tourism
+It was developed as part of the **English Access Scholarship Program** (U.S. Embassy in Mexico) outreach activities, with destinations researched and written by Access students.
 
-## Acknowledgments
+## My role
+The original structure was created by the team at [iManzs03/tabasco-tourism](https://github.com/iManzs03/tabasco-tourism). I led the final version:
+- Content integration and adaptation of the destinations written by students
+- UI improvements and accessibility adjustments
+- Destination curation
+- Final preparation and deployment for the presentation
 
-The original website structure, design foundation, and initial implementation were created by the original development team.
+## Featured destinations
+Comalcalco · Agua Blanca · Villahermosa · Balancán & Tren Maya · Grutas de Coconá · Tapijulapa · El Bellote · Pantanos de Centla · Tenosique
 
-This version includes additional refinements, content integration, UI improvements, destination curation, accessibility adjustments, and final preparation for presentation as part of the English Access Program and related outreach activities.
-
-## Project Goals
-
-* Promote tourism in Tabasco.
-* Highlight cultural and natural attractions.
-* Showcase destinations created by Access students.
-* Provide visitors with an engaging and modern browsing experience.
-
-## Featured Destinations
-
-* Comalcalco
-* Agua Blanca
-* Villahermosa
-* Balancán & Tren Maya
-* Grutas de Coconá
-* Tapijulapa
-* El Bellote
-* Pantanos de Centla
-* Tenosique
+## Pages
+What to do · Where to eat · Where to stay · How to get there · Student projects
 
 ## Technologies
+HTML5 · CSS3 · JavaScript · Responsive design
 
-* HTML5
-* CSS3
-* JavaScript
-* Responsive Design
+## Status
+Completed (2026).
 
 ## Credits
+- Original project: [iManzs03/tabasco-tourism](https://github.com/iManzs03/tabasco-tourism)
+- Refinement, integration and deployment: Alejandro Clatza
 
-Original project:
-https://github.com/iManzs03/tabasco-tourism
-
-Project refinement, integration, content adaptation, and final deployment preparation:
-Alejandro Rasgado
-
-## License
-
-This project is intended for educational and promotional purposes.
+Educational and promotional project.
