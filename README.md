@@ -7,7 +7,7 @@ Explore Tabasco is a bilingual-ready tourism website that promotes the culture, 
 It was developed as part of the **English Access Scholarship Program** (U.S. Embassy in Mexico) outreach activities, with destinations researched and written by Access students.
 
 ## My role
-The original structure was created by the team at [iManzs03/tabasco-tourism](https://github.com/iManzs03/tabasco-tourism). I led the final version:
+The project was built by student teams, each covering a destination. My team built the **Balancán & Tren Maya** page ([balancan](https://github.com/clatza/balancan)), and I was the **final deployment lead** for the whole site:
 - Content integration and adaptation of the destinations written by students
 - UI improvements and accessibility adjustments
 - Destination curation
